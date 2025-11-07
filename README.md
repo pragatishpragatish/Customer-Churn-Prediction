@@ -128,7 +128,7 @@ Customer-Churn-Prediction/
 
 ### **Step 1:** Clone the repository
 ```bash
-git clone https://github.com/<your-username>/Customer-Churn-Prediction.git
+git clone https://github.com/pragatishpragatish/Customer-Churn-Prediction.git
 cd Customer-Churn-Prediction
 ```
 
@@ -164,8 +164,8 @@ prediction = model.predict(sample)
 ---
 
 ## ✍️ Contributors
-**Student Name:** *[Your Full Name]*  
-**Register Number:** *[Your Roll Number]*  
+**Student Name:** *Pragatish A M*  
+**Register Number:** *RA2211047010055*  
 **Institution:** SRM University – School of Computing
 
 ---
